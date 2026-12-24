@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GamePlatform.Core/GamePlatform.Core.csproj" />
+    <Project Path="src/GamePlatform.Games.Tambola/GamePlatform.Games.Tambola.csproj" />
+    <Project Path="src/GamePlatform.Server/GamePlatform.Server.csproj" />
+    <Project Path="src/GamePlatform.UI/GamePlatform.UI.csproj" />
+    <Project Path="src/GamePlatform.Web/GamePlatform.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GamePlatform.Tests/GamePlatform.Tests.csproj" />
+  </Folder>
+</Solution>
